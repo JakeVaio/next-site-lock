@@ -1,0 +1,50 @@
+{
+  "name": "@jakevaio/next-site-lock",
+  "version": "0.1.0",
+  "description": "Password page for a Next.js site before launch. One file to add, signed cookie, no database.",
+  "license": "MIT",
+  "author": "JakeVaio (https://github.com/JakeVaio)",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/JakeVaio/next-site-lock.git"
+  },
+  "keywords": [
+    "nextjs",
+    "password",
+    "password-protect",
+    "staging",
+    "pre-launch",
+    "proxy",
+    "middleware",
+    "shopify",
+    "headless"
+  ],
+  "type": "module",
+  "sideEffects": false,
+  "engines": {
+    "node": ">=20"
+  },
+  "files": [
+    "dist"
+  ],
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    }
+  },
+  "scripts": {
+    "compile": "rm -rf dist && tsc -p tsconfig.build.json",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "check": "npm run typecheck && npm test && npm run compile"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "typescript": "^7.1.2",
+    "vitest": "^5.1.2"
+  }
+}
