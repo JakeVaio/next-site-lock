@@ -20,7 +20,7 @@ Add a pre-launch password page to this Next.js site using the
 @jakevaio/next-site-lock package.
 
 1. Install it with this project's package manager:
-     npm install github:JakeVaio/next-site-lock#v0.1.0
+     npm install github:JakeVaio/next-site-lock
    npm 12 and later block GitHub packages by default. If npm refuses, add the
    line allow-git=root to .npmrc in the project root and try again. Tell me if
    you did this.
@@ -49,7 +49,7 @@ redeploy after changing them if my host needs that.
 ## Install by hand
 
 ```bash
-npm install github:JakeVaio/next-site-lock#v0.1.0
+npm install github:JakeVaio/next-site-lock
 ```
 
 npm 12 and later block packages from GitHub unless your project allows them. If you see that error, add `allow-git=root` to your project's `.npmrc`.
